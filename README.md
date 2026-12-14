@@ -1,6 +1,6 @@
 # Md Faijan Ali — Portfolio
 
-A multi-page portfolio designed and built by me, showcasing my profile, skills, projects, professional photo and resume.
+A professionally designed, multi-page portfolio showcasing my expertise in full-stack development, technical skills, and software engineering projects. Built to highlight my experience with Java, Spring Boot, React, and modern web technologies, along with my professional background and achievements.
 
 ## Pages
 - `index.html` — Home, introduction, skills, selected projects and education
