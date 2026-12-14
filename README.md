@@ -1,6 +1,6 @@
 # Md Faijan Ali — Portfolio
 
-A multi-page portfolio inspired by the structure and visual language of the supplied B-Ted PortfolioWebsite reference, rewritten with Faijan Ali's own profile, projects, photo and resume.
+A multi-page portfolio designed and built by me, showcasing my profile, skills, projects, professional photo and resume.
 
 ## Pages
 - `index.html` — Home, introduction, skills, selected projects and education
